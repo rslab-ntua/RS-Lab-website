@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}?v=3">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+</head>
+<body>
+
+  <div class="nav-outer">
+    <header class="nav wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/rslab-logo-mark.svg' | relative_url }}" alt="RSlab — Remote Sensing Laboratory, NTUA" width="142" height="40">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+
+      <nav id="main-menu" class="menu" aria-label="Main">
+        <ul class="menu-list">
+          {% for item in site.navigation %}
+            {% if item.children %}
+              {% assign section_active = false %}
+              {% for child in item.children %}{% if page.url == child.url %}{% assign section_active = true %}{% endif %}{% endfor %}
+              <li class="menu-item has-sub{% if section_active %} is-active{% endif %}">
+                <button class="menu-link" type="button" aria-expanded="false" aria-controls="sub-{{ forloop.index }}">
+                  {{ item.title }}
+                  <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <ul class="submenu" id="sub-{{ forloop.index }}">
+                  {% for child in item.children %}
+                    <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
+                  {% endfor %}
+                </ul>
+              </li>
+            {% else %}
+              <li class="menu-item{% if page.url == item.url %} is-active{% endif %}">
+                <a class="menu-link" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </nav>
+    </header>
+  </div>
+
+  {{ content }}
+
+  <div class="footer-outer">
+    <footer class="footer wrap">
+      <div class="footer-top">
+        <img src="{{ '/assets/rslab-logo-white.svg' | relative_url }}" alt="RSlab — Remote Sensing Laboratory, NTUA" width="152" height="72" loading="lazy">
+        <nav class="footer-menu" aria-label="Footer">
+          {% for item in site.navigation %}
+            <div>
+              {% if item.children %}
+                <p class="mono">{{ item.title }}</p>
+                <ul>
+                  {% for child in item.children %}<li><a href="{{ child.url | relative_url }}">{{ child.title }}</a></li>{% endfor %}
+                </ul>
+              {% else %}
+                <p class="mono"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></p>
+              {% endif %}
+            </div>
+          {% endfor %}
+        </nav>
+      </div>
+      <div class="footer-bottom mono">
+        <span>© <span id="y">2026</span> R.S.Lab @ N.T.U.A.</span>
+        <a href="https://github.com/rslab-ntua">GitHub ↗</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="{{ '/site.js' | relative_url }}?v=3" defer></script>
+</body>
+</html>

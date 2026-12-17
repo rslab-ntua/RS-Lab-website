@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<main>
+  <section class="page-head wrap">
+    <p class="crumbs mono">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      {% if page.section %}<span aria-hidden="true">/</span> <span>{{ page.section }}</span>{% endif %}
+      <span aria-hidden="true">/</span> <span aria-current="page">{{ page.title }}</span>
+    </p>
+    <h1>{{ page.title }}</h1>
+    {% if page.intro %}<p class="page-intro">{{ page.intro }}</p>{% endif %}
+  </section>
+
+  <section class="page-body wrap">
+    {{ content }}
+  </section>
+</main>
