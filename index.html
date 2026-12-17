@@ -3,31 +3,155 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RS Lab @ NTUA - Test Page</title>
-  <style>
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f4f7fa; color: #1f2933; }
-    header { background: #0b3d5c; color: #fff; padding: 3rem 1.5rem; text-align: center; }
-    header h1 { margin: 0 0 .5rem; font-size: 2.2rem; }
-    header p { margin: 0; opacity: .85; }
-    main { max-width: 720px; margin: 2rem auto; padding: 0 1.5rem; line-height: 1.6; }
-    .card { background: #fff; border-radius: 8px; padding: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
-    .ok { display: inline-block; background: #e3f6ea; color: #1b7a3d; padding: .25rem .75rem; border-radius: 999px; font-weight: 600; }
-    footer { text-align: center; color: #6b7785; font-size: .9rem; padding: 2rem 1rem; }
-  </style>
+  <title>Remote Sensing Laboratory · NTUA</title>
+  <meta name="description" content="The Remote Sensing Laboratory of the National Technical University of Athens develops methods that turn satellite, aerial and drone imagery into reliable information about land, water, cities and climate.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12.5' fill='none' stroke='%23111513'/%3E%3Cellipse cx='14' cy='14' rx='12.5' ry='5' fill='none' stroke='%23111513'/%3E%3Ccircle cx='22' cy='8' r='3' fill='%23D3222E'/%3E%3C/svg%3E">
 </head>
 <body>
-  <header>
-    <h1>Remote Sensing Laboratory</h1>
-    <p>National Technical University of Athens</p>
-  </header>
-  <main>
-    <div class="card">
-      <p class="ok">GitHub Pages is working</p>
-      <h2>Test page</h2>
-      <p>This is a placeholder page for the new RS Lab website. The full site is coming soon.</p>
+
+  <div class="nav-outer">
+    <header class="nav wrap">
+      <a class="brand" href="#top" aria-label="RS Lab NTUA, home">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><circle cx="14" cy="14" r="12.5" stroke="currentColor"/><ellipse cx="14" cy="14" rx="12.5" ry="5" stroke="currentColor"/><circle cx="22" cy="8" r="2.5" fill="#D3222E"/></svg>
+        <span><b>RS Lab</b> NTUA</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#research">Research</a>
+        <a href="#data">Data &amp; methods</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn--ghost" href="#contact">Contact
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </header>
+  </div>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div>
+        <p class="eyebrow mono muted">Remote Sensing Laboratory · School of Rural, Surveying &amp; Geoinformatics Engineering · NTUA</p>
+        <h1>Reading the Earth from orbit, <span>pixel by pixel.</span></h1>
+      </div>
+      <div class="hero-side">
+        <p class="lede">We develop methods that turn satellite, aerial and drone imagery into reliable information about land, water, cities and climate.</p>
+        <div class="actions">
+          <a class="btn" href="#research">Explore research
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost" href="#contact">Join the lab
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <figure class="figure">
+        <img src="assets/hero-coast.jpg" alt="Aerial view of coastal farmland meeting the sea">
+        <div class="grid" aria-hidden="true"></div>
+        <div class="roi" aria-hidden="true"><span class="mono">ROI · NDVI 0.71</span></div>
+        <figcaption class="mono"><span>37.9780° N · 23.7830° E</span><span>Fig. 01 — Coastal agricultural mosaic</span><span>Scale 1:50 000</span></figcaption>
+      </figure>
     </div>
+
+    <section id="research" class="research wrap">
+      <div class="split-head">
+        <div>
+          <div class="section-label mono"><span class="n">01</span><span class="bar"></span><span>Research</span></div>
+          <h2 class="section-title">What we study</h2>
+        </div>
+        <p>From multispectral and hyperspectral sensors to SAR and very-high-resolution imagery, we combine physical models with machine learning to monitor a changing planet.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="img"><img src="assets/agriculture.jpg" alt="Aerial view of agricultural fields" loading="lazy"><span class="idx mono">A.01</span></div>
+          <h3>Agriculture &amp; food security</h3>
+          <p>Crop-type mapping, yield estimation and irrigation monitoring from multi-temporal optical and radar time series.</p>
+        </article>
+        <article class="card">
+          <div class="img"><img src="assets/urban-athens.jpg" alt="Dense urban fabric of Athens seen from above" loading="lazy"><span class="idx mono">A.02</span></div>
+          <h3>Urban environments</h3>
+          <p>Land-use change, urban heat and building extraction for growing cities, with Athens as our living laboratory.</p>
+        </article>
+        <article class="card">
+          <div class="img"><img src="assets/coast.jpg" alt="Green coastal farmland along a sea cliff" loading="lazy"><span class="idx mono">A.03</span></div>
+          <h3>Coasts, water &amp; hazards</h3>
+          <p>Shoreline change, water quality, flood and wildfire mapping to support rapid response and planning.</p>
+        </article>
+        <article class="card">
+          <div class="img"><img src="assets/ai-fields.jpg" alt="Black-and-white aerial view of field patterns" loading="lazy"><span class="idx mono">A.04</span></div>
+          <h3>AI for Earth observation</h3>
+          <p>Deep learning for classification, change detection and data fusion across sensors and scales.</p>
+        </article>
+      </div>
+    </section>
+
+    <div id="data" class="wrap">
+      <section class="band">
+        <div>
+          <p class="kicker mono">02 — Data &amp; methods</p>
+          <h2>Open data, reproducible pipelines and tools we share with the community.</h2>
+        </div>
+        <div class="right">
+          <p>We work with Copernicus and Landsat archives, commercial very-high-resolution data and our own UAV campaigns, and publish code and datasets wherever we can.</p>
+          <ul class="chips mono">
+            <li>Sentinel-1 SAR</li><li>Sentinel-2 MSI</li><li>Landsat 8/9</li>
+            <li>Hyperspectral</li><li>UAV / LiDAR</li><li>Deep learning</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <section id="news" class="news wrap">
+      <div class="news-head">
+        <div>
+          <div class="section-label mono"><span class="n">03</span><span class="bar"></span><span>News &amp; publications</span></div>
+          <h2 class="section-title">Latest from the lab</h2>
+        </div>
+        <a class="btn btn--ghost" href="https://github.com/rslab-ntua">Lab on GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <!-- Sample entries: replace with real news and publications. -->
+      <ul class="rows">
+        <li><a class="row" href="#news"><time class="mono">Sample</time><span class="t">Example: new journal paper on crop-type mapping with Sentinel-2 time series</span><span class="k mono">Publication</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+        <li><a class="row" href="#news"><time class="mono">Sample</time><span class="t">Example: open PhD and postdoc positions in Earth observation &amp; AI</span><span class="k mono">Opportunity</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+        <li><a class="row" href="#news"><time class="mono">Sample</time><span class="t">Example: field campaign with UAV hyperspectral sensors</span><span class="k mono">Fieldwork</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+      </ul>
+    </section>
   </main>
-  <footer>&copy; <span id="y"></span> R.S.Lab @ N.T.U.A.</footer>
-  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+
+  <div id="contact" class="contact-outer">
+    <section class="contact wrap">
+      <div>
+        <div class="section-label mono"><span class="n">04</span><span class="bar"></span><span>Contact</span></div>
+        <h2 class="section-title">Interested in working <span>with us?</span></h2>
+        <p class="intro">We welcome students, researchers and partners from academia, industry and public bodies.</p>
+        <a class="btn" href="https://github.com/rslab-ntua">Get in touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="meta">
+        <div>
+          <p class="mono muted">Address</p>
+          <p>National Technical University of Athens<br>Zografou Campus<br>Heroon Polytechniou 9<br>15780 Zografou, Greece</p>
+        </div>
+        <div>
+          <p class="mono muted">Coordinates</p>
+          <p>37.9780° N<br>23.7830° E</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="footer-outer">
+    <footer class="footer wrap mono">
+      <span>© <span id="y">2026</span> R.S.Lab @ N.T.U.A.</span>
+      <span>Remote Sensing Laboratory</span>
+      <a href="https://github.com/rslab-ntua">GitHub ↗</a>
+    </footer>
+  </div>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
 </html>
