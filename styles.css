@@ -84,6 +84,8 @@ h2.section-title {
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 18px; padding-bottom: 18px; }
 .brand { display: flex; align-items: center; text-decoration: none; }
 .brand img { height: 40px; width: auto; }
+.brands { display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
+.brand-sep { width: 1px; height: 32px; background: var(--color-rule); }
 
 /* Main menu with dropdowns */
 .menu-list { display: flex; align-items: center; gap: 4px; list-style: none; }
@@ -299,4 +301,6 @@ h2.section-title {
   .footer-bottom { flex-direction: column; }
   .placeholder { padding: var(--spacing-3); }
   .brand img { height: 34px; }
+  .brands { gap: 12px; }
+  .brand-sep { height: 28px; }
 }
