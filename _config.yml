@@ -1,0 +1,44 @@
+# Site settings for GitHub Pages (Jekyll).
+title: Remote Sensing Laboratory · NTUA
+description: >-
+  The Remote Sensing Laboratory of the National Technical University of Athens
+  develops methods that turn satellite, aerial and drone imagery into reliable
+  information about land, water, cities and climate.
+
+# The site is served from https://rslab-ntua.github.io/RS-Lab-website/
+# If you move it to a custom domain, set baseurl to "".
+baseurl: "/RS-Lab-website"
+
+# Main menu. Edit this list to add, rename or reorder menus and submenus.
+# A menu with "children" opens a dropdown; one with "url" is a direct link.
+navigation:
+  - title: Research
+    children:
+      - { title: Projects, url: /research/projects/ }
+      - { title: Resources, url: /research/resources/ }
+  - title: People
+    children:
+      - { title: Faculty, url: /people/faculty/ }
+      - { title: PhD, url: /people/phd/ }
+      - { title: Post Doc, url: /people/postdoc/ }
+  - title: Education
+    children:
+      - { title: Undergraduate Studies, url: /education/undergraduate/ }
+      - { title: Postgraduate Studies, url: /education/postgraduate/ }
+      - { title: Course Materials, url: /education/course-materials/ }
+  - title: Publications
+    url: /publications/
+  - title: News
+    children:
+      - { title: Latest News, url: /news/latest/ }
+      - { title: ScAInce Cafe, url: /news/scaince-cafe/ }
+  - title: Opportunities
+    children:
+      - { title: Thesis Topics, url: /opportunities/thesis-topics/ }
+      - { title: PhD Positions, url: /opportunities/phd-positions/ }
+      - { title: Post Doc Positions, url: /opportunities/postdoc-positions/ }
+  - title: Find Us
+    url: /find-us/
+
+exclude:
+  - README.md

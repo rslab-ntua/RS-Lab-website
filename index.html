@@ -1,34 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Remote Sensing Laboratory · NTUA</title>
-  <meta name="description" content="The Remote Sensing Laboratory of the National Technical University of Athens develops methods that turn satellite, aerial and drone imagery into reliable information about land, water, cities and climate.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-</head>
-<body>
-
-  <div class="nav-outer">
-    <header class="nav wrap">
-      <a class="brand" href="#top">
-        <img src="assets/rslab-logo-mark.svg" alt="RSlab — Remote Sensing Laboratory, NTUA" width="142" height="40">
-      </a>
-      <nav class="nav-links" aria-label="Main">
-        <a href="#research">Research</a>
-        <a href="#data">Data &amp; methods</a>
-        <a href="#news">News</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="btn btn--ghost" href="#contact">Contact
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </header>
-  </div>
-
+---
+layout: default
+---
   <main id="top">
     <section class="hero wrap">
       <div>
@@ -38,9 +10,9 @@
       <div class="hero-side">
         <p class="lede">We develop methods that turn satellite, aerial and drone imagery into reliable information about land, water, cities and climate.</p>
         <div class="actions">
-          <a class="btn" href="#research">Explore research
+          <a class="btn" href="{{ '/research/projects/' | relative_url }}">Explore research
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn--ghost" href="#contact">Join the lab
+          <a class="btn btn--ghost" href="{{ '/opportunities/thesis-topics/' | relative_url }}">Join the lab
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
@@ -109,14 +81,14 @@
           <div class="section-label mono"><span class="n">03</span><span class="bar"></span><span>News &amp; publications</span></div>
           <h2 class="section-title">Latest from the lab</h2>
         </div>
-        <a class="btn btn--ghost" href="https://github.com/rslab-ntua">Lab on GitHub
+        <a class="btn btn--ghost" href="{{ '/news/latest/' | relative_url }}">All news
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <!-- Sample entries: replace with real news and publications. -->
       <ul class="rows">
-        <li><a class="row" href="#news"><time class="mono">Sample</time><span class="t">Example: new journal paper on crop-type mapping with Sentinel-2 time series</span><span class="k mono">Publication</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
-        <li><a class="row" href="#news"><time class="mono">Sample</time><span class="t">Example: open PhD and postdoc positions in Earth observation &amp; AI</span><span class="k mono">Opportunity</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
-        <li><a class="row" href="#news"><time class="mono">Sample</time><span class="t">Example: field campaign with UAV hyperspectral sensors</span><span class="k mono">Fieldwork</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+        <li><a class="row" href="{{ '/publications/' | relative_url }}"><time class="mono">Sample</time><span class="t">Example: new journal paper on crop-type mapping with Sentinel-2 time series</span><span class="k mono">Publication</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+        <li><a class="row" href="{{ '/opportunities/phd-positions/' | relative_url }}"><time class="mono">Sample</time><span class="t">Example: open PhD and postdoc positions in Earth observation &amp; AI</span><span class="k mono">Opportunity</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+        <li><a class="row" href="{{ '/news/latest/' | relative_url }}"><time class="mono">Sample</time><span class="t">Example: field campaign with UAV hyperspectral sensors</span><span class="k mono">Fieldwork</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
       </ul>
     </section>
   </main>
@@ -127,7 +99,7 @@
         <div class="section-label mono"><span class="n">04</span><span class="bar"></span><span>Contact</span></div>
         <h2 class="section-title">Interested in working <span>with us?</span></h2>
         <p class="intro">We welcome students, researchers and partners from academia, industry and public bodies.</p>
-        <a class="btn" href="https://github.com/rslab-ntua">Get in touch
+        <a class="btn" href="{{ '/find-us/' | relative_url }}">Find us
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <div class="meta">
@@ -142,17 +114,3 @@
       </div>
     </section>
   </div>
-
-  <div class="footer-outer">
-    <footer class="footer wrap">
-      <img src="assets/rslab-logo-white.svg" alt="RSlab — Remote Sensing Laboratory, NTUA" width="152" height="72" loading="lazy">
-      <div class="meta mono">
-        <span>© <span id="y">2026</span> R.S.Lab @ N.T.U.A.</span>
-        <a href="https://github.com/rslab-ntua">GitHub ↗</a>
-      </div>
-    </footer>
-  </div>
-
-  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-</body>
-</html>
