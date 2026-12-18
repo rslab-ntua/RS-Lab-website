@@ -167,7 +167,7 @@ h2.section-title {
 .hero { display: grid; grid-template-columns: 7fr 5fr; column-gap: var(--spacing-5); row-gap: var(--spacing-3); align-items: start; padding-top: var(--spacing-5); padding-bottom: var(--spacing-5); }
 .hero .eyebrow { grid-column: 1 / -1; }
 .hero h1 { font-size: var(--text-display); line-height: .98; letter-spacing: -.035em; font-weight: 600; }
-.hero h1 .accent { color: var(--color-accent); font-weight: 400; }
+.hero h1 .accent { color: var(--color-accent); font-weight: 400; display: block; }
 /* Headline typing effect (site.js). Hidden until the script starts; shown anyway after 2s if it never runs. */
 .js .hero h1.type-on { visibility: hidden; animation: type-reveal 0s 2s forwards; }
 .js .hero h1.type-on.typing { visibility: visible; animation: none; }
