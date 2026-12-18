@@ -219,6 +219,9 @@ h2.section-title {
 .research { padding-top: var(--spacing-6); padding-bottom: var(--spacing-5); }
 .split-head { display: grid; grid-template-columns: 5fr 7fr; gap: var(--spacing-5); align-items: end; margin-bottom: var(--spacing-5); }
 .split-head p { font-size: var(--text-base); line-height: 1.6; color: var(--color-ink-muted); max-width: 560px; }
+/* Desktop: intro paragraph sits 50px lower; the extra margin keeps the usual gap above the cards. */
+.research .split-head { margin-bottom: calc(var(--spacing-5) + 50px); }
+.research .split-head p { position: relative; top: 50px; }
 .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--spacing-3); }
 .card { display: flex; flex-direction: column; gap: 14px; }
 .card .img { position: relative; aspect-ratio: 4/3; overflow: hidden; border-radius: var(--radius-sm); background: var(--color-rule); }
@@ -347,6 +350,8 @@ h2.section-title {
   .brand-sep { height: 36px; }
   .hero .eyebrow { font-size: 15px; line-height: 1.45; }
   .hero-side { padding-top: 0; }
+  .research .split-head { margin-bottom: var(--spacing-5); }
+  .research .split-head p { top: 0; }
   .stat { padding: var(--spacing-3) var(--spacing-2) var(--spacing-3); }
   .stat::before { left: var(--spacing-2); }
   .stat .num { font-size: 38px; }
