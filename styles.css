@@ -323,7 +323,8 @@ h2.section-title {
   .footer-bottom { flex-direction: column; }
   .footer-brand { align-items: flex-start; }
   .placeholder { padding: var(--spacing-3); }
-  .brand img { height: 34px; }
+  .brand img { height: 46px; }
   .brands { gap: 12px; }
-  .brand-sep { height: 28px; }
+  .brand-sep { height: 36px; }
+  .hero .eyebrow { font-size: 15px; line-height: 1.45; }
 }
