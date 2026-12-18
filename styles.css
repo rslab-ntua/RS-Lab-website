@@ -321,6 +321,7 @@ h2.section-title {
   .row .k { display: none; }
   .news-head { flex-direction: column; align-items: start; }
   .footer-bottom { flex-direction: column; }
+  .footer-brand { align-items: flex-start; }
   .placeholder { padding: var(--spacing-3); }
   .brand img { height: 34px; }
   .brands { gap: 12px; }
