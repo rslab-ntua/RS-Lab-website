@@ -253,7 +253,7 @@ h2.section-title {
 .social--footer { gap: 10px; }
 .social--footer a { width: 40px; height: 40px; border-color: rgba(255,255,255,.35); border-radius: 50%; color: #fff; }
 .social--footer svg { width: 18px; height: 18px; }
-.footer-menu { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--spacing-3); }
+.footer-menu { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--spacing-3); }
 .footer-menu .mono { color: #fff; margin-bottom: 10px; }
 .footer-menu ul { list-style: none; display: grid; gap: 6px; }
 .footer-menu a { color: rgba(255,255,255,.75); text-decoration: none; font-size: var(--text-sm); }
@@ -294,6 +294,7 @@ h2.section-title {
 @media (max-width: 1024px) {
   :root { --text-display: 64px; --text-2xl: 40px; --gutter: 32px; }
   .cards { grid-template-columns: repeat(2, 1fr); }
+  .footer-menu { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
 }
 @media (max-width: 760px) {
   :root { --text-display: 46px; --text-2xl: 34px; --text-xl: 26px; --text-lg: 19px; --gutter: 20px; --spacing-5: 44px; --spacing-6: 72px; }
