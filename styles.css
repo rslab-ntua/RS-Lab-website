@@ -199,6 +199,22 @@ h2.section-title {
   background: linear-gradient(transparent, rgba(17,21,19,.6));
 }
 
+/* Lab in numbers */
+.stats {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: var(--color-surface); border: 1px solid var(--color-rule); border-top: 0;
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+}
+.stat { position: relative; padding: var(--spacing-4) var(--spacing-4) 36px; }
+.stat + .stat { border-left: 1px solid var(--color-rule); }
+.stat::before {
+  content: ""; position: absolute; top: 0; left: var(--spacing-4); width: 40px; height: 3px;
+  background: linear-gradient(90deg, var(--color-teal), var(--color-blue-bright));
+}
+.stat dt { color: var(--color-accent); font-weight: 600; }
+.stat .num { font-size: 56px; font-weight: 500; line-height: 1.05; letter-spacing: -.02em; margin: 10px 0 8px; }
+.stat .lbl { font-size: var(--text-sm); color: var(--color-ink-muted); line-height: 1.4; }
+
 /* Research */
 .research { padding-top: var(--spacing-6); padding-bottom: var(--spacing-5); }
 .split-head { display: grid; grid-template-columns: 5fr 7fr; gap: var(--spacing-5); align-items: end; margin-bottom: var(--spacing-5); }
@@ -305,6 +321,9 @@ h2.section-title {
 @media (max-width: 1024px) {
   :root { --text-display: 64px; --text-2xl: 40px; --gutter: 32px; }
   .cards { grid-template-columns: repeat(2, 1fr); }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat:nth-child(3) { border-left: 0; }
+  .stat:nth-child(n+3) { border-top: 1px solid var(--color-rule); }
   .footer-menu { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
 }
 @media (max-width: 760px) {
@@ -327,4 +346,8 @@ h2.section-title {
   .brands { gap: 12px; }
   .brand-sep { height: 36px; }
   .hero .eyebrow { font-size: 15px; line-height: 1.45; }
+  .stat { padding: var(--spacing-3) var(--spacing-2) var(--spacing-3); }
+  .stat::before { left: var(--spacing-2); }
+  .stat .num { font-size: 38px; }
+  .stat .lbl { font-size: 14px; }
 }
