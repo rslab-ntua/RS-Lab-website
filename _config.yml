@@ -5,9 +5,8 @@ description: >-
   develops methods that turn satellite, aerial and drone imagery into reliable
   information about land, water, cities and climate.
 
-# The site is served from https://rslab-ntua.github.io/RS-Lab-website/
-# If you move it to a custom domain, set baseurl to "".
-baseurl: "/RS-Lab-website"
+# The site is served from https://rslab-ntua.github.io/ (repository rslab-ntua.github.io).
+baseurl: ""
 
 # Main menu. Edit this list to add, rename or reorder menus and submenus.
 # A menu with "children" opens a dropdown; one with "url" is a direct link.
