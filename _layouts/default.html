@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.className += ' js';</script>
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}?v=7">
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}?v=8">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
 </head>
 <body>
@@ -91,6 +92,6 @@
     </footer>
   </div>
 
-  <script src="{{ '/site.js' | relative_url }}?v=3" defer></script>
+  <script src="{{ '/site.js' | relative_url }}?v=4" defer></script>
 </body>
 </html>
