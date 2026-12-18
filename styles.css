@@ -242,7 +242,17 @@ h2.section-title {
 .footer-outer { background: var(--color-ink); }
 .footer { padding-top: 56px; padding-bottom: 32px; color: rgba(255,255,255,.7); }
 .footer-top { display: grid; grid-template-columns: 200px 1fr; gap: var(--spacing-5); padding-bottom: var(--spacing-4); border-bottom: 1px solid rgba(255,255,255,.15); }
-.footer img { height: 72px; width: auto; }
+.footer-brand { display: flex; flex-direction: column; align-items: center; width: fit-content; }
+.footer-brand img { height: 96px; width: auto; display: block; margin-top: -13px; }
+
+/* Social icons (Contact section + footer) */
+.social { display: flex; gap: 12px; margin-top: var(--spacing-3); }
+.social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid var(--color-ink); border-radius: var(--radius-sm); color: var(--color-ink); text-decoration: none; transition: background .15s, border-color .15s, color .15s; }
+.social a:hover { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.social svg { width: 20px; height: 20px; }
+.social--footer { gap: 10px; }
+.social--footer a { width: 40px; height: 40px; border-color: rgba(255,255,255,.35); border-radius: 50%; color: #fff; }
+.social--footer svg { width: 18px; height: 18px; }
 .footer-menu { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--spacing-3); }
 .footer-menu .mono { color: #fff; margin-bottom: 10px; }
 .footer-menu ul { list-style: none; display: grid; gap: 6px; }
